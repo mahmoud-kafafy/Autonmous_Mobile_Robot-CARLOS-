@@ -1,0 +1,15 @@
+~/andrew/devel/lib/pure_pursuit/pure_pursuit
+rosrun pp_controller_2020a object_detected.py 
+rosrun pp_controller_2020a robot_controller.py 
+roslaunch lab_4 gazebo.launch
+ ~/catkin_ws_carlos7/devel/lib/pp_controller_2020a/pp_controller_2020a
+ 
+./build_ros_model.sh pure_pursuit.tgz andrew
+
+roslaunch lab_4 carlos.launch 
+
+
+~/catkin_ws_simulink7/devel/lib/pure_pursuit/pure_pursuit 
+ ~/carlos_ws_simulink3/devel/lib/pure_pursuit/pure_pursuit
+
+

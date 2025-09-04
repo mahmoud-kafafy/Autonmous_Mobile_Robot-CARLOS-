@@ -1,0 +1,4 @@
+<launch>
+    <node name="start" pkg="encoder_pkg" type="launch_file_starter.py" output="screen" />
+
+</launch>

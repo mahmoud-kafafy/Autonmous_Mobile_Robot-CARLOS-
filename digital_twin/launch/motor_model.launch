@@ -1,0 +1,8 @@
+<launch>
+    <!-- Launch multiple nodes -->
+    <node name="motor_model1" pkg="digital_twin" type="neural_network_motor_model.py" />
+    <node name="motor_model2" pkg="digital_twin" type="neural_network_motor_model2.py"/>
+    <node name="rpmtorad" pkg="digital_twin" type="velocity_to_cmd_vel.py" />
+    <!-- <node name="tune" pkg="digital_twin" type="tune_j.py" output="screen" /> -->
+
+</launch>

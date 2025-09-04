@@ -1,0 +1,9 @@
+<launch>
+   
+
+    <!-- Launch node from another package -->
+    <node name="ekf_odom_omar" pkg="encoder_pkg" type="ekf_odom_pub" output="screen"/>
+    <include file="$(find summit_odometry)/launch/start_filter.launch"/> 
+
+
+</launch>

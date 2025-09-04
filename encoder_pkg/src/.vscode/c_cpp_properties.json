@@ -1,0 +1,24 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/mahmoudkafafy/catkin_ws_carlos7/devel/include/**",
+        "/opt/ros/noetic/include/**",
+        "/home/mahmoudkafafy/catkin_ws_carlos7/src/encoder_pkg/include/**",
+        "/home/mahmoudkafafy/catkin_ws_carlos7/src/gui/include/**",
+        "/home/mahmoudkafafy/catkin_ws_carlos7/src/pp_controller_2020a/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}

@@ -1,0 +1,23 @@
+<launch>
+   
+
+    <!-- Launch multiple nodes -->
+    <node name="robot_path" pkg="encoder_pkg" type="robot_path.py" output="screen" />
+    <node name="odom" pkg="encoder_pkg" type="odom_transformation.py" output="screen" />
+    <node name="wheels" pkg="encoder_pkg" type="wheels.py" output="screen" />
+    <!-- <node name="control" pkg="encoder_pkg" type="Lyapunov.py" output="screen" /> -->
+    <node pkg="encoder_pkg" name="Lyapunov" type="Lyapunov.py">
+        <param name="K_x" value="1.5" />   
+        <param name="K_theta" value="1.5" />
+        <param name="Vd_des" value="0.05" />   
+        <param name="Omega_des" value="0" />
+        <param name="damping_coeff" value="0.02" />
+       </node>
+    <!-- <node name="printing" pkg="encoder_pkg" type="printing_control.py" output="screen" /> -->
+  
+    
+   
+
+       
+   
+</launch>

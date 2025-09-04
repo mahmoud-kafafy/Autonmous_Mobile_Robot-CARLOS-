@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by
+Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="carlos" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:include filename="$(find carlos)/urdf/carlos.gazebo" />
+
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="0.032178 0 0.12736"
+        rpy="0 0 0" />
+      <mass
+        value="0.25" />
+      <inertia
+        ixx="0.26204"
+        ixy="-0.0020569"
+        ixz="-0.006665"
+        iyy="0.055568"
+        iyz="-5.2976E-05"
+        izz="0.76545" />
+
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0.03"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://carlos/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.75294 0.75294 0.75294 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0.03"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://carlos/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <link
+    name="right_wheel">
+    <inertial>
+      <origin
+        xyz="-2.88E-12 -1.3759E-11 -0.020017"
+        rpy="0 0 0" />
+      <mass
+        value="0.54034" />
+      <inertia
+        ixx="0.0011053"
+        ixy="7.2178E-13"
+        ixz="-1.3094E-17"
+        iyy="0.0011053"
+        iyz="1.0474E-16"
+        izz="0.0020626" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://carlos/meshes/right_wheel.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.75294 0.75294 0.75294 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://carlos/meshes/right_wheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <joint
+    name="right_wheel_joint"
+    type="continuous">
+    <origin
+      xyz="0.14421 -0.23 0.08"
+      rpy="1.5708 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="right_wheel" />
+    <axis
+      xyz="0 0 -1" />
+    <dynamics
+      damping="0.0"
+      friction="0.0" />
+  </joint>
+
+  <link
+    name="left_wheel">
+    <inertial>
+      <origin
+        xyz="-2.88E-12 -1.3759E-11 0.019983"
+        rpy="0 0 0" />
+      <mass
+        value="0.54034" />
+      <inertia
+        ixx="0.0011053"
+        ixy="7.2178E-13"
+        ixz="-1.2989E-17"
+        iyy="0.0011053"
+        iyz="1.0501E-16"
+        izz="0.0020626" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://carlos/meshes/left_wheel.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.75294 0.75294 0.75294 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://carlos/meshes/left_wheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <joint
+    name="left_wheel_joint"
+    type="continuous">
+    <origin
+      xyz="0.14421 0.23 0.08"
+      rpy="1.5708 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="left_wheel" />
+    <axis
+      xyz="0 0 -1" />
+    <dynamics
+      damping="0.0"
+      friction="0.0" />
+  </joint>
+
+  <link
+    name="right_caster">
+    <inertial>
+      <origin
+        xyz="0.0072797 -0.00018245 -0.012161"
+        rpy="0 0 0" />
+      <mass
+        value="0.032704" />
+      <inertia
+        ixx="1.4156E-05"
+        ixy="-2.4968E-09"
+        ixz="1.9499E-06"
+        iyy="1.2103E-05"
+        iyz="-4.8933E-08"
+        izz="2.0934E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://carlos/meshes/right_caster.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.7451 0.73725 0.72941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://carlos/meshes/right_caster.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <joint
+    name="right_caster_joint"
+    type="fixed">
+    <origin
+      xyz="-0.25079 -0.09 0.07679"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="right_caster" />
+    <axis
+      xyz="0 0 1" />
+    <dynamics
+      damping="0.1"
+      friction="0.0" />
+  </joint>
+
+  <link
+    name="right_caster_wheel">
+    <inertial>
+      <origin
+        xyz="0 0 -2.7756E-17"
+        rpy="0 0 0" />
+      <mass
+        value="0.058286" />
+      <inertia
+        ixx="1.4532E-05"
+        ixy="-1.8666E-21"
+        ixz="-2.4643E-07"
+        iyy="1.4525E-05"
+        iyz="1.8587E-20"
+        izz="2.4359E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://carlos/meshes/right_caster_wheel.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://carlos/meshes/right_caster_wheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <joint
+    name="right_caster_wheel_joint"
+    type="continuous">
+    <origin
+      xyz="0.037774 -0.00094659 -0.046787"
+      rpy="1.5708 0 0" /> <!-- Ensure correct orientation -->
+    <parent
+      link="right_caster" />
+    <child
+      link="right_caster_wheel" />
+    <axis
+      xyz="0 0 1" /> <!-- Vertical axis for rotation -->
+    <dynamics
+      damping="0.0"
+      friction="0.0" />
+  </joint>
+
+
+  <link
+    name="left_caster">
+    <inertial>
+      <origin
+        xyz="0.0072796 0.00018243 -0.012161"
+        rpy="0 0 0" />
+      <mass
+        value="0.032704" />
+      <inertia
+        ixx="1.4156E-05"
+        ixy="2.4718E-09"
+        ixz="1.9497E-06"
+        iyy="1.2103E-05"
+        iyz="4.8879E-08"
+        izz="2.0933E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://carlos/meshes/left_caster.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.7451 0.73725 0.72941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://carlos/meshes/left_caster.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <joint
+    name="left_caster_joint"
+    type="fixed">
+    <origin
+      xyz="-0.25079 0.09 0.07679"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="left_caster" />
+    <axis
+      xyz="0 0 1" />
+    <dynamics
+      damping="0.0"
+      friction="0.0" />
+  </joint>
+
+  <link
+    name="left_caster_wheel">
+    <inertial>
+      <origin
+        xyz="0 -2.7756E-17 0"
+        rpy="0 0 0" />
+      <mass
+        value="0.058286" />
+      <inertia
+        ixx="1.4532E-05"
+        ixy="6.3651E-22"
+        ixz="2.4643E-07"
+        iyy="1.4525E-05"
+        iyz="4.156E-20"
+        izz="2.4359E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://carlos/meshes/left_caster_wheel.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://carlos/meshes/left_caster_wheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <joint
+    name="left_caster_wheel_joint"
+    type="continuous"> <!-- Changed from fixed to continuous -->
+    <origin
+      xyz="0.037774 0.00094659 -0.046787"
+      rpy="1.5708 0 0" /> <!-- Set rpy to 0 0 0 for free rotation -->
+    <parent
+      link="left_caster" />
+    <child
+      link="left_caster_wheel" />
+    <axis
+      xyz="0 0 1" /> <!-- Axis aligned with the vertical z-axis -->
+    <dynamics
+      damping="0.0"
+      friction="0.0" />
+  </joint>
+
+
+</robot>

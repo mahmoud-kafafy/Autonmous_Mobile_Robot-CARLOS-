@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="newPrefix">
+    <file>Carlos Logo for White backgrounds.png</file>
+    <file>background.png</file>
+  </qresource>
+</RCC>

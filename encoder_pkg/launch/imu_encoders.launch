@@ -1,0 +1,18 @@
+<launch>
+    <!-- Include other launch files -->
+    <include file="$(find mpu9250_ros_driver)/launch/imu_demo.launch" /> 
+     <!-- Include other launch files -->
+    <include file="$(find vectornav)/launch/vectornav.launch" /> 
+
+
+    <!-- Launch multiple nodes -->
+    <node name="count_velocity_read" pkg="encoder_pkg" type="pwm_read.py" output="screen" />
+    <node name="count_velocity_read2" pkg="encoder_pkg" type="pwm_read2.py" output="screen" />
+    <node name="send_speed_motor1" pkg="encoder_pkg" type="send_speed_motor1.py" output="screen" />
+    <node name="send_speed_motor2" pkg="encoder_pkg" type="send_speed_motor2.py" output="screen" />
+    <node pkg="rostopic" type="rostopic" name="rostopic_pub" output="screen" args="pub /wheels geometry_msgs/Twist '{linear: {x: 0.0, y: 0.0, z: 0.0}, angular: {x: 0.0, y: 0.0, z: 0.0}}'"/>
+    <!-- <node name="printer" pkg="encoder_pkg" type="printing.py" output="screen" /> -->
+    <node name="object_detected" pkg="pp_controller_2020a" type="object_detected.py" output="screen"/>
+    <!-- <node name="object_detected" pkg="perception" type="node.py" output="screen"/> -->
+
+</launch>

@@ -1,0 +1,22 @@
+<launch>
+  <include
+    file="$(find gazebo_ros)/launch/empty_world.launch" />
+  <node
+    name="tf_footprint_base"
+    pkg="tf"
+    type="static_transform_publisher"
+    args="0 0 0 0 0 0 base_link base_footprint 40" />
+  <param name="robot_description" command="$(find xacro)/xacro '$(find carlos)/urdf/carlos.xacro'" />
+  <node name="spawn_urdf" pkg="gazebo_ros" type="spawn_model"
+    args="-param robot_description -urdf -model carlos" output="screen" />
+  <node
+    name="fake_joint_calibration"
+    pkg="rostopic"
+    type="rostopic"
+    args="pub /calibrated std_msgs/Bool true" />
+  <!-- <node name="object_detected" pkg="pp_controller_2020a" type="object_detected.py" output="screen" /> -->
+  <!-- <node name="robot_controller" pkg="carlos" type="velocity_to_cmd_vel.py" output="screen" /> -->
+
+  <!-- <node name="rviz" pkg="rviz" type="rviz" args="-d $(find lab_4)/rviz/config.rviz"/>  -->
+
+</launch>

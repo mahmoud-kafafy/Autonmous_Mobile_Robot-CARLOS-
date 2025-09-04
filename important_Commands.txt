@@ -1,0 +1,47 @@
+rosrun encoder_pkg count.py 
+rosrun encoder_pkg ekf_odom_pub
+roslaunch mpu9250_ros_driver imu_demo.launch 
+(install complementry filter for imu from github https://github.com/obensustam2/mpu9250_ros_driver)
+roslaunch summit_odometry start_filter.launch
+(install ekf package sudo apt install ros-noetic-robot-localization)
+
+export TURTLEBOT3_MODEL=burger
+roslaunch turtlebot3_fake turtlebot3_fake.launch
+rostopic echo /odom_data_euler 
+
+-------------------------------------------------
+
+roslaunch encoder_pkg imu_encoders.launch 
+roslaunch encoder_pkg localization.launch 
+
+--------------------------------------------------
+
+rosrun encoder_pkg send_speed_motor1.py 
+rosrun encoder_pkg send_speed_motor2.py
+rosrun encoder_pkg talker.py 
+
+-----------------------------------------------------
+rostopic pub /stm1 std_msgs/Int16 "data: -10"
+
+-----------------------------------------------------
+
+rostopic pub /wheels geometry_msgs/Twist '{linear: {x: 5.0, y: 5.0, z: 0.0}, angular: {x: 0.0, y: 0.0, z: 0.0}}'
+rostopic pub /cmd_vel geometry_msgs/Twist '{linear: {x: 0.2, y: 0.0, z: 0.0}, angular: {x: 0.0, y: 0.0, z: 0.0}}'
+rostopic pub /wheels geometry_msgs/Twist '{linear: {x: 0.0, y: 0.0, z: 0.0}, angular: {x: 0.0, y: 0.0, z: 0.0}}'
+rostopic pub /wheels geometry_msgs/Twist '{linear: {x: 0.0, y: 10.0, z: 0.0}, angular: {x: 0.0, y: 0.0, z: 0.0}}'
+rostopic hz /wheels
+
+
+
+roslaunch lab_4 combined.launch 
+rosrun lab_4 cmd_to_rpm.py
+rosrun lab_4 project.py 
+
+--------------------------------------------------------
+/opt/ros/noetic/lib/plotjuggler/plotjuggler
+
+
+rosbag play --clock --rate 0.4 2024-08-22-15-43-21.bag 
+
+source devel/setup.bash
+

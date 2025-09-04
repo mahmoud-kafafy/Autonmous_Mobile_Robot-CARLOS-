@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="enabled">
+   <bool>true</bool>
+  </property>
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1168</width>
+    <height>827</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <widget class="QPushButton" name="pushButton_5">
+   <property name="geometry">
+    <rect>
+     <x>160</x>
+     <y>720</y>
+     <width>791</width>
+     <height>81</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton
+{
+	border-radius:20px;
+	font-family:century gothic;
+	font-size:24px;
+    font-weight: bold;
+    background: darkgrey;
+	color:black;
+
+}
+
+QPushButton:hover
+{
+	background: black;
+	color:orange;
+}
+</string>
+   </property>
+   <property name="text">
+    <string>Back to Main Window</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="Generatemap">
+   <property name="geometry">
+    <rect>
+     <x>340</x>
+     <y>540</y>
+     <width>391</width>
+     <height>61</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton
+{
+	background: transparent;
+	color:orange;
+	border-radius:20px;
+	font-family:century gothic;
+	font-size:24px;
+    font-weight: bold;
+
+}
+
+QPushButton:hover
+{
+	background:orange;
+	color:white;
+}
+</string>
+   </property>
+   <property name="text">
+    <string>Generate Map</string>
+   </property>
+  </widget>
+  <widget class="QCommandLinkButton" name="commandLinkButton">
+   <property name="geometry">
+    <rect>
+     <x>400</x>
+     <y>610</y>
+     <width>261</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>View Map</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="StartMap">
+   <property name="geometry">
+    <rect>
+     <x>390</x>
+     <y>30</y>
+     <width>331</width>
+     <height>101</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton
+{
+	background:grey;
+	color:orange;
+	border-radius:20px;
+	font-family:century gothic;
+	font-size:30px;
+    font-weight: bold;
+
+}
+
+QPushButton:hover
+{
+	background:orange;
+	color:white;
+}
+</string>
+   </property>
+   <property name="text">
+    <string>Start Mapping </string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="mapphoto">
+   <property name="geometry">
+    <rect>
+     <x>60</x>
+     <y>190</y>
+     <width>461</width>
+     <height>291</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="pixmap">
+    <pixmap>../photos/1055446.png</pixmap>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame">
+   <property name="geometry">
+    <rect>
+     <x>630</x>
+     <y>170</y>
+     <width>481</width>
+     <height>331</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QFrame {
+    background: rgba(0, 0, 0, 100); /* RGB color with alpha (100/255) */
+	border-radius:50px;
+
+}
+</string>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::StyledPanel</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+   <widget class="QPushButton" name="pushButton_3">
+    <property name="geometry">
+     <rect>
+      <x>300</x>
+      <y>130</y>
+      <width>150</width>
+      <height>80</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton
+{
+	background:orange;
+	color:white;
+	border-radius:20px;
+	font-family:century gothic;
+	font-size:24px;
+}
+
+QPushButton:hover
+{
+	background:white;
+	color:orange;
+}
+</string>
+    </property>
+    <property name="text">
+     <string>Right</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton_2">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>130</y>
+      <width>150</width>
+      <height>80</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton
+{
+	background:orange;
+	color:white;
+	border-radius:20px;
+	font-family:century gothic;
+	font-size:24px;
+}
+
+QPushButton:hover
+{
+	background:white;
+	color:orange;
+}
+</string>
+    </property>
+    <property name="text">
+     <string>Left</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton">
+    <property name="geometry">
+     <rect>
+      <x>150</x>
+      <y>30</y>
+      <width>171</width>
+      <height>80</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton
+{
+	background:orange;
+	color:white;
+	border-radius:20px;
+	font-family:century gothic;
+	font-size:24px;
+}
+
+QPushButton:hover
+{
+	background:white;
+	color:orange;
+}
+</string>
+    </property>
+    <property name="text">
+     <string>Forward</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton_4">
+    <property name="geometry">
+     <rect>
+      <x>150</x>
+      <y>230</y>
+      <width>181</width>
+      <height>80</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton
+{
+	background:orange;
+	color:white;
+	border-radius:20px;
+	font-family:century gothic;
+	font-size:24px;
+}
+
+QPushButton:hover
+{
+	background:white;
+	color:orange;
+}
+</string>
+    </property>
+    <property name="text">
+     <string>Backward</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>790</x>
+     <y>140</y>
+     <width>141</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Liberation Sans</family>
+     <pointsize>14</pointsize>
+     <italic>true</italic>
+    </font>
+   </property>
+   <property name="text">
+    <string>Manuel Control</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="viewmap">
+   <property name="geometry">
+    <rect>
+     <x>340</x>
+     <y>620</y>
+     <width>391</width>
+     <height>61</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton
+{
+    background: transparent;
+	color:orange;
+	border-radius:20px;
+	font-family:century gothic;
+	font-size:24px;
+    font-weight: bold;
+
+}
+
+QPushButton:hover
+{
+	background:orange;
+	color:white;
+}
+</string>
+   </property>
+   <property name="text">
+    <string>View Map</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
